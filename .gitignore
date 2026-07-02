@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.env/
+
+# Data & Large Files
+*.zip
+*.h5
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# Dataset folders (too large for GitHub)
+DL_SIP/DL_SIP/data/
+DL_SIP/DL_SIP/RESULTS/
+DL_SIP/DL_SIP/data2/
+
+# macOS files
+.DS_Store
+__MACOSX/
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+
+# Log files
+*.log
