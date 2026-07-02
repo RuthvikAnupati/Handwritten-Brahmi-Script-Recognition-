@@ -17,19 +17,12 @@ venv/
 env/
 .env/
 
-# Data & Large Files
-*.zip
+# Saved Model files (too large)
 *.h5
-*.pkl
 *.pt
 *.pth
 *.onnx
 *.tflite
-
-# Dataset folders (too large for GitHub)
-DL_SIP/DL_SIP/data/
-DL_SIP/DL_SIP/RESULTS/
-DL_SIP/DL_SIP/data2/
 
 # macOS files
 .DS_Store
