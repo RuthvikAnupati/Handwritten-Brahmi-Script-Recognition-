@@ -1,6 +1,6 @@
-# Indic Handwritten Character Recognition using Deep Learning
+# Handwritten Brahmi Character Recognition using Deep Learning
 
-A comparative study of deep learning architectures for recognizing handwritten Indic script characters, achieving **97% accuracy** using MobileNetV2.
+A comparative study of deep learning architectures for recognizing handwritten Brahmi script characters, achieving **97% accuracy** using MobileNetV2.
 
 ---
 
